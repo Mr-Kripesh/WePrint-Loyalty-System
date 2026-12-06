@@ -1,0 +1,10 @@
+/data/
+/nfc/lib/
+/nfc/Register-reader.json
+*.dpapi
+*.sqlite*
+*.db
+__pycache__/
+node_modules/
+.env*
+*.log
